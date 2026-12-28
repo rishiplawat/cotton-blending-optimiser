@@ -1,0 +1,20 @@
+# Dependencies and builds
+node_modules/
+dist/
+.venv/
+__pycache__/
+.pytest_cache/
+*.tsbuildinfo
+
+# Never here: settings, keys, dumps
+.env
+.env.*
+*.pem
+*.key
+*.log
+
+# Editors
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
