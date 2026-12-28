@@ -1,0 +1,13 @@
+{
+  "name": "cotton-web",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Screens of the cotton blending tool. They do not build on their own: see the main README.",
+  "license": "SEE LICENSE IN ../LICENSE",
+  "scripts": {
+    "lint": "oxlint"
+  },
+  "devDependencies": {
+    "oxlint": "^1.99.0"
+  }
+}
